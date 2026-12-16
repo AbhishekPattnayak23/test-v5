@@ -1,0 +1,107 @@
+{
+  "lead_id": "RK_001",
+  "identity": {
+    "name": "Ram Kim",
+    "email": "ram.kim@email.com",
+    "phone": "+91 91234 56789",
+    "location": "Hyderabad, IN",
+    "local_time": "2:45 PM",
+    "avatar_color": "green",
+    "tags": ["3 Past trips", "High Intent"]
+  },
+  "route_header": {
+    "origin": "HYD",
+    "origin_full": "Hyderabad",
+    "destination": "DXB",
+    "destination_full": "Dubai"
+  },
+  "ai_mission_brief": {
+    "summary": "Ram represents a high probability deal. He's viewed the Dubai itinerary 4 times this week and opened 4 of 5 emails. Engagement is peaking.",
+    "goal": "Secure a confirmed booking. Send itinerary now. Do not introduce alternate destinations.",
+    "probability_level": "high"
+  },
+  "deal_intelligence": {
+    "est_budget": "₹1.5L – ₹2.2L",
+    "travel_dates": "Mar 22 – Mar 27",
+    "travellers": "2 Adults",
+    "emails_opened": "4 / 5",
+    "calls_done": 1,
+    "last_activity": "2h ago",
+    "intent_score": 92,
+    "deal_stage": "Package Matched"
+  },
+  "behavior_tracking": {
+    "travels_with": "Couple · Romantic",
+    "hotel_preference": "5★ · Luxury brand",
+    "trip_pace": "Moderate",
+    "dietary": "No restrictions",
+    "must_do": ["Desert Safari", "Burj Khalifa"],
+    "flight_class": "Business class",
+    "preferred_contact": "WhatsApp",
+    "decision_speed": "Fast"
+  },
+  "persona_profile": {
+    "primary": {
+      "title": "The Luxury Seeker",
+      "description": "5★ hotels, business class, branded experiences. Comfort is non-negotiable."
+    },
+    "secondary": {
+      "title": "Romantic Escapist",
+      "description": "Prefers curated, memorable couple experiences."
+    },
+    "signals": ["Luxury"]
+  },
+  "recent_activity": [
+    {
+      "status": "active",
+      "event": "Viewing Dubai itinerary page",
+      "timestamp": "Just now · On website",
+      "dot_color": "green"
+    },
+    {
+      "status": "completed",
+      "event": "Opened email — Package details",
+      "timestamp": "2 hours ago · Gmail",
+      "dot_color": "blue"
+    },
+    {
+      "status": "completed",
+      "event": "Replied on WhatsApp",
+      "timestamp": "Yesterday · 4:12 PM",
+      "dot_color": "blue"
+    },
+    {
+      "status": "completed",
+      "event": "Call with agent completed",
+      "timestamp": "Yesterday · 11:30 AM",
+      "dot_color": "blue"
+    },
+    {
+      "status": "historical",
+      "event": "Initial enquiry via website",
+      "timestamp": "3 days ago",
+      "dot_color": "grey"
+    }
+  ],
+  "client_history": {
+    "total_trips": 3,
+    "last_trip": "Maldives · 2024",
+    "avg_spend": "₹2.1L / trip",
+    "preferred_dest": "Beach · Luxury",
+    "preferred_airlines": ["Emirates", "Qatar Airways"],
+    "loyalty_status": "Gold"
+  },
+  "recommendations": {
+    "next_best_action": "Send Now",
+    "reason": "Engagement is at peak and decision window is active",
+    "alternatives": ["Call Now", "Send Offer"]
+  },
+  "actions": {
+    "primary": { "label": "Send Now", "key": "SEND_NOW" },
+    "secondary": [
+      { "label": "Call Now", "key": "CALL_NOW" },
+      { "label": "Send Offer", "key": "SEND_OFFER" },
+      { "label": "Follow Up", "key": "FOLLOW_UP" }
+    ]
+  }
+}

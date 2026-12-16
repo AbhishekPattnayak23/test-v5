@@ -1,0 +1,60 @@
+{
+  "feature_order": [
+    "intent",
+    "engagement",
+    "readiness",
+    "confidence",
+    "trip_intent_completeness"
+  ],
+  "engine_parameters": {
+    "velocity_threshold": 0.001,
+    "initial_state_value": 0.5,
+    "initial_covariance_value": 1.0
+  },
+  "matrices": {
+    "transition_matrix": [
+      [ 0.97, 0.02, 0.01, 0.00, 0.00 ],
+      [ 0.00, 0.97, 0.00, 0.00, 0.00 ],
+      [ 0.00, 0.02, 0.97, 0.00, 0.00 ],
+      [ 0.00, 0.00, 0.00, 0.97, 0.00 ],
+      [ 0.00, 0.00, 0.00, 0.00, 1.00 ]
+    ],
+    "process_noise_diagonal": 0.02,
+    "process_noise_exceptions": {
+      "trip_intent_completeness": 0.00
+    }
+  },
+  "signal_config": {
+    "email_open": { "features": { "engagement": 0.4 }, "noise": 0.4 },
+    "email_click": { "features": { "engagement": 0.6, "intent": 0.4 }, "noise": 0.2 },
+    "chat_query": { "features": { "engagement": 0.7, "readiness": 0.5, "intent": 0.5 }, "noise": 0.15 },
+    "pricing_view": { "features": { "engagement": 0.7, "readiness": 0.9, "intent": 0.75 }, "noise": 0.05 },
+    "pricing_query": { "features": { "engagement": 0.7, "readiness": 0.9, "intent": 0.85 }, "noise": 0.05 },
+    "comparison": { "features": { "engagement": 0.8, "confidence": 0.5, "intent": 0.6 }, "noise": 0.2 },
+    "demo_booked": { "features": { "engagement": 0.9, "readiness": 1.0, "confidence": 0.9, "intent": 0.95 }, "noise": 0.01 },
+    "document_download": { "features": { "engagement": 0.6, "readiness": 0.4 }, "noise": 0.3 },
+    "no_activity": { "features": { "engagement": 0.05, "readiness": 0.1, "intent": 0.15 }, "noise": 0.4 },
+    "default_signal": { "features": {}, "noise": 0.3 }
+  },
+  "scoring_weights": {
+    "intent": 0.45,
+    "readiness": 0.25,
+    "engagement": 0.15,
+    "confidence": 0.10,
+    "trip_intent_completeness": 0.05
+  },
+  "category_thresholds": {
+    "hot": {
+      "score_gt": 80.0,
+      "velocity_gt": 0.01
+    },
+    "warm": {
+      "score_gt": 50.0,
+      "velocity_gt": 0.0
+    }
+  },
+  "heuristics": {
+    "intent_base_weight": 0.6,
+    "intent_completeness_multiplier": 0.4
+  }
+}

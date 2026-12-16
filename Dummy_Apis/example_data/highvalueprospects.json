@@ -1,0 +1,93 @@
+{
+  "total_count": 8,
+  "leads": [
+    {
+      "lead_id": "HV_001",
+      "lead_name": "Vikram Singh",
+      "route": "DEL ➔ ZUR",
+      "label": "VIP – 7 trips",
+      "persona": { "type": "Luxury Seeker", "category": "Couple" },
+      "metrics": { "package_value": "₹6.5L", "stage": "Negotiation", "pipeline_days": "8 days" },
+      "ai_insights": { "summary": "Prefers private luxury experiences", "risk_level": "low", "intent_score": 94 },
+      "last_activity": { "description": "Call scheduled", "time_ago": "1h ago" },
+      "primary_action": "Call Now"
+    },
+    {
+      "lead_id": "HV_002",
+      "lead_name": "Ritika Malhotra",
+      "route": "DEL ➔ PAR",
+      "label": "VIP – 5 trips",
+      "persona": { "type": "Luxury Explorer", "category": "Solo" },
+      "metrics": { "package_value": "₹5.2L", "stage": "Package matched", "pipeline_days": "6 days" },
+      "ai_insights": { "summary": "Interested in premium boutique stays", "risk_level": "low", "intent_score": 91 },
+      "last_activity": { "description": "Email opened", "time_ago": "2h ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "HV_003",
+      "lead_name": "Sanjay Kapoor",
+      "route": "BLR ➔ NYC",
+      "label": "VIP – 6 trips",
+      "persona": { "type": "Business Traveler", "category": "Solo" },
+      "metrics": { "package_value": "₹7.1L", "stage": "Discussion", "pipeline_days": "5 days" },
+      "ai_insights": { "summary": "Requires business class and premium hotels", "risk_level": "low", "intent_score": 89 },
+      "last_activity": { "description": "WhatsApp reply", "time_ago": "30m ago" },
+      "primary_action": "Call Now"
+    },
+    {
+      "lead_id": "HV_004",
+      "lead_name": "Neha Arora",
+      "route": "DEL ➔ MAL",
+      "label": "VIP – 4 trips",
+      "persona": { "type": "Relaxation Lover", "category": "Couple" },
+      "metrics": { "package_value": "₹4.8L", "stage": "Package matched", "pipeline_days": "4 days" },
+      "ai_insights": { "summary": "Focused on overwater villa upgrades", "risk_level": "low", "intent_score": 92 },
+      "last_activity": { "description": "Viewed itinerary", "time_ago": "1h ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "HV_005",
+      "lead_name": "Amit Jain",
+      "route": "DEL ➔ LON",
+      "label": "VIP – 6 trips",
+      "persona": { "type": "Family Planner", "category": "Family" },
+      "metrics": { "package_value": "₹5.9L", "stage": "Negotiation", "pipeline_days": "9 days" },
+      "ai_insights": { "summary": "Comparing multiple premium packages", "risk_level": "medium", "intent_score": 88 },
+      "last_activity": { "description": "Call completed", "time_ago": "3h ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "HV_006",
+      "lead_name": "Pooja Bansal",
+      "route": "BLR ➔ ROM",
+      "label": "VIP – 5 trips",
+      "persona": { "type": "Culture Enthusiast", "category": "Couple" },
+      "metrics": { "package_value": "₹4.3L", "stage": "Shortlisted", "pipeline_days": "7 days" },
+      "ai_insights": { "summary": "Interested in guided luxury tours", "risk_level": "low", "intent_score": 87 },
+      "last_activity": { "description": "Email clicked", "time_ago": "2h ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "HV_007",
+      "lead_name": "Kunal Shah",
+      "route": "DEL ➔ SYD",
+      "label": "VIP – 8 trips",
+      "persona": { "type": "Luxury Adventurer", "category": "Family" },
+      "metrics": { "package_value": "₹6.8L", "stage": "Discussion", "pipeline_days": "6 days" },
+      "ai_insights": { "summary": "Looking for premium family-friendly stays", "risk_level": "low", "intent_score": 90 },
+      "last_activity": { "description": "WhatsApp message", "time_ago": "40m ago" },
+      "primary_action": "Call Now"
+    },
+    {
+      "lead_id": "HV_008",
+      "lead_name": "Isha Gupta",
+      "route": "DEL ➔ AMS",
+      "label": "VIP – 5 trips",
+      "persona": { "type": "Explorer", "category": "Solo" },
+      "metrics": { "package_value": "₹4.9L", "stage": "Package matched", "pipeline_days": "5 days" },
+      "ai_insights": { "summary": "Highly engaged with itinerary emails", "risk_level": "low", "intent_score": 89 },
+      "last_activity": { "description": "Email opened", "time_ago": "1h ago" },
+      "primary_action": "Send Now"
+    }
+  ]
+}

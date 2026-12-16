@@ -1,0 +1,93 @@
+{
+  "total_count": 8,
+  "leads": [
+    {
+      "lead_id": "IP_001",
+      "lead_name": "Manoj Kumar",
+      "route": "HYD ➔ SIN",
+      "label": "2 past trips",
+      "persona": { "type": "Planner", "category": "Family" },
+      "metrics": { "package_value": "₹2.1L", "stage": "Discussion", "pipeline_days": "3 days" },
+      "ai_insights": { "summary": "Clarifying hotel options", "risk_level": "medium", "intent_score": 78 },
+      "last_activity": { "description": "WhatsApp message", "time_ago": "10m ago" },
+      "primary_action": "Call Now"
+    },
+    {
+      "lead_id": "IP_002",
+      "lead_name": "Ankit Shah",
+      "route": "DEL ➔ DXB",
+      "label": "New client",
+      "persona": { "type": "Quick Planner", "category": "Solo" },
+      "metrics": { "package_value": "₹1.3L", "stage": "Discussion", "pipeline_days": "2 days" },
+      "ai_insights": { "summary": "Comparing 2 packages", "risk_level": "low", "intent_score": 80 },
+      "last_activity": { "description": "Email clicked", "time_ago": "25m ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "IP_003",
+      "lead_name": "Ritika Jain",
+      "route": "BLR ➔ MAL",
+      "label": "1 past trip",
+      "persona": { "type": "Relaxation Lover", "category": "Couple" },
+      "metrics": { "package_value": "₹2.6L", "stage": "Shortlisted", "pipeline_days": "4 days" },
+      "ai_insights": { "summary": "Interested in upgrades", "risk_level": "low", "intent_score": 82 },
+      "last_activity": { "description": "Viewed itinerary", "time_ago": "1h ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "IP_004",
+      "lead_name": "Kunal Mehta",
+      "route": "DEL ➔ PAR",
+      "label": "2 past trips",
+      "persona": { "type": "Explorer", "category": "Couple" },
+      "metrics": { "package_value": "₹3.2L", "stage": "Negotiation", "pipeline_days": "5 days" },
+      "ai_insights": { "summary": "Negotiating price", "risk_level": "medium", "intent_score": 79 },
+      "last_activity": { "description": "Call ongoing", "time_ago": "5m ago" },
+      "primary_action": "Call Now"
+    },
+    {
+      "lead_id": "IP_005",
+      "lead_name": "Sneha Reddy",
+      "route": "HYD ➔ GOI",
+      "label": "New client",
+      "persona": { "type": "Weekend Traveler", "category": "Friends" },
+      "metrics": { "package_value": "₹55K", "stage": "Discussion", "pipeline_days": "1 day" },
+      "ai_insights": { "summary": "Exploring quick getaway options", "risk_level": "low", "intent_score": 76 },
+      "last_activity": { "description": "WhatsApp reply", "time_ago": "15m ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "IP_006",
+      "lead_name": "Rahul Khanna",
+      "route": "DEL ➔ LON",
+      "label": "3 past trips",
+      "persona": { "type": "Family Planner", "category": "Family" },
+      "metrics": { "package_value": "₹4.2L", "stage": "Shortlisted", "pipeline_days": "6 days" },
+      "ai_insights": { "summary": "Comparing hotels", "risk_level": "medium", "intent_score": 81 },
+      "last_activity": { "description": "Email opened", "time_ago": "2h ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "IP_007",
+      "lead_name": "Pooja Verma",
+      "route": "BLR ➔ BALI",
+      "label": "New client",
+      "persona": { "type": "Explorer", "category": "Couple" },
+      "metrics": { "package_value": "₹1.9L", "stage": "Discussion", "pipeline_days": "3 days" },
+      "ai_insights": { "summary": "Evaluating activities", "risk_level": "low", "intent_score": 77 },
+      "last_activity": { "description": "Viewed page", "time_ago": "1h ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "IP_008",
+      "lead_name": "Amit Agarwal",
+      "route": "DEL ➔ NYC",
+      "label": "2 past trips",
+      "persona": { "type": "Business Traveler", "category": "Solo" },
+      "metrics": { "package_value": "₹5.5L", "stage": "Negotiation", "pipeline_days": "7 days" },
+      "ai_insights": { "summary": "Finalizing itinerary", "risk_level": "medium", "intent_score": 83 },
+      "last_activity": { "description": "Call done", "time_ago": "1h ago" },
+      "primary_action": "Call Now"
+    }
+  ]
+}

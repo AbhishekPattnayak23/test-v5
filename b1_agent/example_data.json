@@ -1,0 +1,221 @@
+[
+  {
+    "user_id": "U001",
+    "mandatory_fields": ["Destination","Budget"],
+    "guiding_fields": ["Activities"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"UNKNOWN","value":null,"Num_asks":1},
+      "Duration": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Start Date": {"state":"IGNORE","value":null,"Num_asks":2},
+      "End Date": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Group Size": {"state":"KNOWN","value":1,"Num_asks":1},
+      "Budget": {"state":"UNKNOWN","value":0,"Num_asks":1},
+      "Reason for travel": {"state":"OPEN","value":"Just exploring","Num_asks":2},
+      "Activities": {"state":"UNKNOWN","value":[],"Num_asks":0},
+      "Start location": {"state":"KNOWN","value":"Delhi","Num_asks":1},
+      "Theme": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Recommended Plan": [{"id":"P1","match_score":96},{"id":"P2","match_score":90}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"DISCOVER","Nurturing_State":"INSPIRE"}
+  },
+
+  {
+    "user_id": "U002",
+    "mandatory_fields": ["Destination","Start Date","Budget"],
+    "guiding_fields": ["Activities","Reason for travel"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"UNKNOWN","value":"","Num_asks":1},
+      "Duration": {"state":"KNOWN","value":"5 days","Num_asks":1},
+      "Start Date": {"state":"KNOWN","value":"2026-12-01","Num_asks":1},
+      "End Date": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Group Size": {"state":"KNOWN","value":4,"Num_asks":1},
+      "Budget": {"state":"KNOWN","value":3500,"Num_asks":1},
+      "Reason for travel": {"state":"OPEN","value":"Fun trip","Num_asks":1},
+      "Activities": {"state":"OPEN","value":[],"Num_asks":1},
+      "Start location": {"state":"KNOWN","value":"Mumbai","Num_asks":1},
+      "Theme": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Recommended Plan": [{"id":"P12","match_score":80}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"DISCOVER","Nurturing_State":"NARROW"}
+  },
+
+  {
+    "user_id": "U003",
+    "mandatory_fields": ["Destination","Budget"],
+    "guiding_fields": ["Activities"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"KNOWN","value":"Goa","Num_asks":1},
+      "Duration": {"state":"KNOWN","value":"3 days","Num_asks":1},
+      "Start Date": {"state":"KNOWN","value":"2026-11-10","Num_asks":1},
+      "End Date": {"state":"KNOWN","value":"2026-11-13","Num_asks":1},
+      "Group Size": {"state":"KNOWN","value":3,"Num_asks":1},
+      "Budget": {"state":"KNOWN","value":1500,"Num_asks":1},
+      "Reason for travel": {"state":"KNOWN","value":"Friends","Num_asks":1},
+      "Activities": {"state":"KNOWN","value":["beach"],"Num_asks":1},
+      "Start location": {"state":"KNOWN","value":"Pune","Num_asks":1},
+      "Theme": {"state":"KNOWN","value":"Party","Num_asks":1},
+      "Recommended Plan": [{"id":"P13","match_score":88}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"PLAN","Nurturing_State":"NONE"}
+  },
+
+  {
+    "user_id": "U004",
+    "mandatory_fields": ["Destination","Start Date","End Date","Budget"],
+    "guiding_fields": ["Reason for travel"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"UNKNOWN","value":"","Num_asks":1},
+      "Duration": {"state":"UNKNOWN","value":"","Num_asks":1},
+      "Start Date": {"state":"KNOWN","value":"2026-10-10","Num_asks":1},
+      "End Date": {"state":"UNKNOWN","value":"","Num_asks":1},
+      "Group Size": {"state":"KNOWN","value":2,"Num_asks":1},
+      "Budget": {"state":"KNOWN","value":4500,"Num_asks":1},
+      "Reason for travel": {"state":"UNKNOWN","value":null,"Num_asks":0},
+      "Activities": {"state":"KNOWN","value":["city"],"Num_asks":1},
+      "Start location": {"state":"KNOWN","value":"Chennai","Num_asks":1},
+      "Theme": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Recommended Plan": [{"id":"P14","match_score":83},{"id":"P15","match_score":81}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"DISCOVER","Nurturing_State":"NARROW"}
+  },
+
+  {
+    "user_id": "U005",
+    "mandatory_fields": ["Destination","Budget"],
+    "guiding_fields": ["Activities","Reason for travel"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"KNOWN","value":"Bali","Num_asks":1},
+      "Duration": {"state":"KNOWN","value":"6 days","Num_asks":1},
+      "Start Date": {"state":"KNOWN","value":"2026-12-20","Num_asks":1},
+      "End Date": {"state":"KNOWN","value":"2026-12-26","Num_asks":1},
+      "Group Size": {"state":"KNOWN","value":2,"Num_asks":1},
+      "Budget": {"state":"KNOWN","value":7000,"Num_asks":1},
+      "Reason for travel": {"state":"KNOWN","value":"Honeymoon","Num_asks":1},
+      "Activities": {"state":"KNOWN","value":["spa"],"Num_asks":1},
+      "Start location": {"state":"KNOWN","value":"Delhi","Num_asks":1},
+      "Theme": {"state":"KNOWN","value":"Luxury","Num_asks":1},
+      "Recommended Plan": [{"id":"P16","match_score":96}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"PLAN","Nurturing_State":"NONE"}
+  },
+
+  {
+    "user_id": "U006",
+    "mandatory_fields": ["Destination","Budget"],
+    "guiding_fields": ["Activities"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"UNKNOWN","value":"","Num_asks":1},
+      "Duration": {"state":"KNOWN","value":"4 days","Num_asks":1},
+      "Start Date": {"state":"KNOWN","value":"2026-09-15","Num_asks":1},
+      "End Date": {"state":"KNOWN","value":"2026-09-19","Num_asks":1},
+      "Group Size": {"state":"KNOWN","value":2,"Num_asks":1},
+      "Budget": {"state":"KNOWN","value":2000,"Num_asks":1},
+      "Reason for travel": {"state":"KNOWN","value":"Relax","Num_asks":1},
+      "Activities": {"state":"UNKNOWN","value":[],"Num_asks":0},
+      "Start location": {"state":"KNOWN","value":"Bangalore","Num_asks":1},
+      "Theme": {"state":"KNOWN","value":"Nature","Num_asks":1},
+      "Recommended Plan": [{"id":"P17","match_score":78},{"id":"P18","match_score":77},{"id":"P19","match_score":76},{"id":"P20","match_score":75},{"id":"P21","match_score":74},{"id":"P22","match_score":73}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"DISCOVER","Nurturing_State":"NARROW"}
+  },
+
+  {
+    "user_id": "U007",
+    "mandatory_fields": ["Destination","Start Date","Budget"],
+    "guiding_fields": ["Reason for travel"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"KNOWN","value":"London","Num_asks":1},
+      "Duration": {"state":"KNOWN","value":"5 days","Num_asks":1},
+      "Start Date": {"state":"KNOWN","value":"2027-01-10","Num_asks":1},
+      "End Date": {"state":"IGNORE","value":null,"Num_asks":0},
+      "Group Size": {"state":"KNOWN","value":2,"Num_asks":1},
+      "Budget": {"state":"KNOWN","value":9000,"Num_asks":1},
+      "Reason for travel": {"state":"KNOWN","value":"Business","Num_asks":1},
+      "Activities": {"state":"KNOWN","value":["city"],"Num_asks":1},
+      "Start location": {"state":"KNOWN","value":"Mumbai","Num_asks":1},
+      "Theme": {"state":"KNOWN","value":"Urban","Num_asks":1},
+      "Recommended Plan": [{"id":"P23","match_score":85}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"PLAN","Nurturing_State":"NONE"}
+  },
+
+  {
+    "user_id": "U008",
+    "mandatory_fields": ["Destination","Budget"],
+    "guiding_fields": ["Activities","Reason for travel"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"UNKNOWN","value":null,"Num_asks":2},
+      "Duration": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Start Date": {"state":"IGNORE","value":null,"Num_asks":2},
+      "End Date": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Group Size": {"state":"OPEN","value":"maybe 2","Num_asks":2},
+      "Budget": {"state":"OPEN","value":"flexible","Num_asks":2},
+      "Reason for travel": {"state":"OPEN","value":"not sure","Num_asks":2},
+      "Activities": {"state":"UNKNOWN","value":[],"Num_asks":0},
+      "Start location": {"state":"KNOWN","value":"Delhi","Num_asks":1},
+      "Theme": {"state":"IGNORE","value":null,"Num_asks":2},
+      "Recommended Plan": [],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"DISCOVER","Nurturing_State":"INSPIRE"}
+  },
+
+  {
+    "user_id": "U009",
+    "mandatory_fields": ["Destination","Start Date","End Date","Budget"],
+    "guiding_fields": ["Activities"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"UNKNOWN","value":"","Num_asks":1},
+      "Duration": {"state":"KNOWN","value":"5 days","Num_asks":1},
+      "Start Date": {"state":"KNOWN","value":"2027-03-10","Num_asks":1},
+      "End Date": {"state":"KNOWN","value":"2027-03-15","Num_asks":1},
+      "Group Size": {"state":"KNOWN","value":1,"Num_asks":1},
+      "Budget": {"state":"UNKNOWN","value":"","Num_asks":1},
+      "Reason for travel": {"state":"KNOWN","value":"Adventure","Num_asks":1},
+      "Activities": {"state":"OPEN","value":[],"Num_asks":1},
+      "Start location": {"state":"KNOWN","value":"Pune","Num_asks":1},
+      "Theme": {"state":"KNOWN","value":"Backpacking","Num_asks":1},
+      "Recommended Plan": [{"id":"P24","match_score":82},{"id":"P25","match_score":80}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"DISCOVER","Nurturing_State":"NARROW"}
+  },
+
+  {
+    "user_id": "U010",
+    "mandatory_fields": ["Destination","Budget"],
+    "guiding_fields": ["Activities"],
+    "thresholds": {"max_matching_products": 5,"book_score": 95,"ask_threshold": 2},
+    "trip_intent": {
+      "Destination": {"state":"KNOWN","value":"Manali","Num_asks":1},
+      "Duration": {"state":"KNOWN","value":"4 days","Num_asks":1},
+      "Start Date": {"state":"KNOWN","value":"2026-12-10","Num_asks":1},
+      "End Date": {"state":"KNOWN","value":"2026-12-14","Num_asks":1},
+      "Group Size": {"state":"KNOWN","value":3,"Num_asks":1},
+      "Budget": {"state":"KNOWN","value":1800,"Num_asks":1},
+      "Reason for travel": {"state":"KNOWN","value":"Friends","Num_asks":1},
+      "Activities": {"state":"KNOWN","value":["snow"],"Num_asks":1},
+      "Start location": {"state":"KNOWN","value":"Delhi","Num_asks":1},
+      "Theme": {"state":"KNOWN","value":"Snow","Num_asks":1},
+      "Recommended Plan": [{"id":"P26","match_score":87}],
+      "TI History": {"state":"KNOWN","value":[],"Num_asks":0}
+    },
+    "expected_output":{"Phase":"PLAN","Nurturing_State":"NONE"}
+  }
+]

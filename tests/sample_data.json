@@ -1,0 +1,92 @@
+{
+  "_id": {
+    "$oid": "697b31330c5d39799c48f99b"
+  },
+  "lead_id": "2f5a5d2f-b63d-4440-8eff-546f4bae85e9",
+  "events": [
+    {
+      "event_id": "5a6da1bc-37fb-4723-bd19-645d91282cfd",
+      "timestamp": "2026-01-29T10:06:18.495143",
+      "content_id": "3f8a9c4e-2b71-4d6f-9e2a-8c1b5d7a4f90",
+      "event_summary": "click at 29/01/2026 10:06 UTC, user clicked a link in an email with subject 'Explore Your Perfect Goa Escape with Kuoni' from campaign 'goa_lead_nurture_2026' that led to booking an appointment on Kuoni website.",
+      "created_at": "2026-01-29T10:06:41.625438"
+    },
+    {
+      "event_id": "5b47ac41-b8a7-4f48-816b-b62c00f83bd5",
+      "timestamp": "2026-01-29T10:11:55.740539",
+      "content_id": "3f8a9c4e-2b71-4d6f-9e2a-8c1b5d7a4f90",
+      "event_summary": "clicked a link in the 'Explore Your Perfect Goa Escape with Kuoni' lead nurture email campaign at 29/01/2026 06:20 UTC, accessing the appointment booking page on the Kuoni website",
+      "created_at": "2026-01-29T10:12:18.328224"
+    },
+    {
+      "event_id": "72b9415f-8c32-4fa9-948a-89982d102a39",
+      "timestamp": "2026-01-29T10:16:44.766103",
+      "content_id": "3f8a9c4e-2b71-4d6f-9e2a-8c1b5d7a4f90",
+      "event_summary": "clicked a link in the email titled 'Explore Your Perfect Goa Escape with Kuoni' at 29/01/2026 10:16 UTC, accessing the appointment booking page on Kuoni's website",
+      "created_at": "2026-01-29T10:17:07.095364"
+    },
+    {
+      "event_id": "58d073d8-df17-4d40-9181-03a393faa5b3",
+      "timestamp": "2026-01-29T10:21:30.207688",
+      "content_id": "3f8a9c4e-2b71-4d6f-9e2a-8c1b5d7a4f90",
+      "event_summary": "click at 29/01/2026 10:21 UTC, the lead clicked a link to the appointment booking page on Kuoni's website via the email campaign 'Explore Your Perfect Goa Escape with Kuoni'.",
+      "created_at": "2026-01-29T10:21:43.472647"
+    },
+    {
+      "event_id": "850c31f0-5b40-4045-b4bc-2d0abb0d8101",
+      "timestamp": "2026-01-29T10:26:47.152466",
+      "content_id": "3f8a9c4e-2b71-4d6f-9e2a-8c1b5d7a4f90",
+      "event_summary": "click at 29/01/2026 10:26 UTC, click on a link in the email campaign 'Explore Your Perfect Goa Escape with Kuoni' leading to the appointment booking page on Kuoni's website",
+      "created_at": "2026-01-29T10:27:10.898424"
+    },
+    {
+      "event_id": "58ea0940-c75d-471c-b19b-561185e42805",
+      "timestamp": "2026-01-29T10:45:18.643278",
+      "content_id": "3f8a9c4e-2b71-4d6f-9e2a-8c1b5d7a4f90",
+      "event_summary": "click at 29/01/2026 10:45 UTC, user clicked a link to the appointment booking page in the email campaign 'Explore Your Perfect Goa Escape with Kuoni'",
+      "created_at": "2026-01-29T10:45:29.431599"
+    },
+    {
+      "event_id": "05cfd2e5-3069-4cc0-a8a6-969267057550",
+      "timestamp": "2026-01-29T10:55:02.235649",
+      "content_id": "3f8a9c4e-2b71-4d6f-9e2a-8c1b5d7a4f90",
+      "event_summary": "click at 29/01/2026 10:55 UTC, engagement with Kuoni's email nurture campaign titled 'Explore Your Perfect Agra Escape with Kuoni' by clicking the appointment booking page link.",
+      "created_at": "2026-01-29T10:55:13.699316"
+    },
+    {
+      "event_id": "a33a8e3f-c4b1-4472-904e-6fa221ea52eb",
+      "timestamp": "2026-01-29T11:39:03.269259",
+      "content_id": "a5f0ef72-8aae-4363-a157-4f6f5b82416b",
+      "event_summary": "clicked a booking appointment link at 29/01/2026 11:39 UTC, no content description provided",
+      "created_at": "2026-01-29T11:39:18.627331"
+    },
+    {
+      "event_id": "75178fac-bdee-4edf-a5fd-3acb1b2e7f04",
+      "timestamp": "2026-01-29T11:53:51.455684",
+      "content_id": "d959849b-2556-48af-9d9a-fb18bce82517",
+      "event_summary": "click at 29/01/2026 11:53 UTC, user clicked on a link within an email titled 'Explore the Majesty of India with Our Exclusive Delhi Tour' which highlighted a classic tour visiting iconic sights in Delhi, Agra, and Jaipur with included experiences and select meals, also clicking on the 'Refine Your Journey with Us' booking appointment link.",
+      "created_at": "2026-01-29T11:54:08.645642"
+    },
+    {
+      "event_id": "eba45c93-9ca4-45f3-ac87-1ebbee9c93fd",
+      "timestamp": "2026-01-29T13:57:59.579064",
+      "content_id": "a5f0ef72-8aae-4363-a157-4f6f5b82416b",
+      "event_summary": "clicked booking appointment link at 29/01/2026 13:57 UTC, link to 'https://www.kuoni.co.uk/home/book-an-appointment/'",
+      "created_at": "2026-01-29T13:58:18.538163"
+    },
+    {
+      "event_id": "e3475f20-5652-4d63-9c62-2634861fac53",
+      "timestamp": "2026-01-29T14:12:31.616326",
+      "content_id": "a5f0ef72-8aae-4363-a157-4f6f5b82416b",
+      "event_summary": "click at 29/01/2026 14:12 UTC, user clicked on a booking appointment link to schedule a consultation via https://www.kuoni.co.uk/home/book-an-appointment/.",
+      "created_at": "2026-01-29T14:12:41.095716"
+    },
+    {
+      "event_id": "cedd6655-8628-493e-8c95-bb9f7026bd6f",
+      "timestamp": "2026-01-29T14:54:13.562271",
+      "content_id": "483abfb6-3913-4550-aad5-0de7edae9e8f",
+      "event_summary": "click at 29/01/2026 14:54 UTC, user clicked on a luxury travel email link featuring multiple curated India travel itineraries by Kuoni including Kerala Explorer Tour, Delhi Tour, Royal Rajasthan Experience, and others, highlighting diverse luxury travel experiences across India.",
+      "created_at": "2026-01-29T14:54:34.961436"
+    }
+  ]
+}

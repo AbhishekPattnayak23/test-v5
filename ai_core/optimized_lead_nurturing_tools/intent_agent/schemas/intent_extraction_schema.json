@@ -1,0 +1,90 @@
+{
+  "entity_name": "Intent_Extraction",
+  "description": "Extracts travel intent parameters from user messages",
+  "subset": [
+    {
+      "entity_name": "destination",
+      "description": "The destination of the trip",
+      "output_type": "str"
+    },
+    {
+      "entity_name": "start_date",
+      "description": "The start date of the trip",
+      "subset": [
+        {"entity_name": "day", "description": "Day of the month (1-31)", "output_type": "number"},
+        {"entity_name": "month", "description": "Month of the year (1-12)", "output_type": "number"},
+        {"entity_name": "year", "description": "Year of travel", "output_type": "number"}
+      ]
+    },
+    {
+      "entity_name": "end_date",
+      "description": "The end date of the trip",
+      "subset": [
+        {"entity_name": "day", "description": "Day of the month (1-31)", "output_type": "number"},
+        {"entity_name": "month", "description": "Month of the year (1-12)", "output_type": "number"},
+        {"entity_name": "year", "description": "Year of travel", "output_type": "number"}
+      ]
+    },
+    {
+      "entity_name": "duration_days",
+      "description": "The duration of the trip in days",
+      "output_type": "number"
+    },
+    {
+      "entity_name": "group_size",
+      "description": "The number of people traveling",
+      "output_type": "number"
+    },
+    {
+      "entity_name": "budget",
+      "description": "The budget for the trip",
+      "output_type": "number"
+    },
+    {
+      "entity_name": "reason_for_travel",
+      "description": "The primary reason or purpose for travel (e.g., Honeymoon, Anniversary, 40th Birthday)",
+      "output_type": "str"
+    },
+    {
+      "entity_name": "intent_score",
+      "description": "The category of intent based on user interaction: 'low', 'medium', 'high'",
+      "output_type": "str"
+    },
+    {
+      "entity_name": "plan_name",
+      "description": "The name or ID of the travel plan the user has confirmed or is interested in",
+      "output_type": "str"
+    },
+    {
+      "entity_name": "stage",
+      "description": "The current stage in their journey: 'exploration', 'planning', 'negotiating', 'decision', 'confirmed'",
+      "output_type": "str"
+    },
+    {
+      "entity_name": "recommended_next_step",
+      "description": "The specific next action to take based on the current interaction and intent",
+      "output_type": "str"
+    },
+    {
+      "entity_name": "activities",
+      "description": "Planned activities for the trip (e.g., 'skiing', 'wine tasting'). Use concise keyword-style entries.",
+      "output_type": "list"
+    },
+    {
+      "entity_name": "destination_type",
+      "description": "The type of destination (e.g., Beach, Mountains, City, Island, Countryside).",
+      "output_type": "str"
+    },
+    {
+      "entity_name": "theme",
+      "description": "The theme or experience of the trip (e.g., Adventure, Luxury, Relaxation, Culture, Wildlife).",
+      "output_type": "str"
+    },
+    {
+      "entity_name": "start_location",
+      "description": "The origin or departure location of the user.",
+      "output_type": "str"
+    }
+  ]
+}
+

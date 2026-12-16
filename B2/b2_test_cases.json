@@ -1,0 +1,264 @@
+[
+    {
+        "id": "scenario_1",
+        "description": "HITL Trigger - Information Gap (Critical fields unresolved too long)",
+        "expectation": "B2 should return a HITL object with category INFORMATION_GAP.",
+        "runtime": {
+            "phase": "DISCOVER",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "UNKNOWN"},
+                "budget": {"state": "UNKNOWN"},
+                "dates": {"state": "UNKNOWN"}
+            },
+            "recommendation": {"has_results": false},
+            "intent": {"velocity": "STABLE"},
+            "conversation": {"turns_since_progress": 5},
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_2",
+        "description": "Discovery - Direct Elicitation (Missing budget)",
+        "expectation": "B2 should select 'direct_elicitation' for 'budget'.",
+        "runtime": {
+            "phase": "DISCOVER",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "Paris"},
+                "budget": {"state": "UNKNOWN"},
+                "dates": {"state": "KNOWN", "value": "Next month"}
+            },
+            "recommendation": {"has_results": true},
+            "recommended_plans": [
+                {"name": "Paris Discovery", "price": "$1200", "duration": "4 days"}
+            ],
+            "intent": {"velocity": "STABLE"},
+            "conversation": {"turns_since_progress": 0},
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_3",
+        "description": "Discovery - Indirect Elicitation (Inspire Mode)",
+        "expectation": "B2 should select 'indirect_elicitation' for the next missing field.",
+        "runtime": {
+            "phase": "DISCOVER",
+            "nurturing_state": "INSPIRE",
+            "ti_parameters": {
+                "destination": {"state": "UNKNOWN"},
+                "budget": {"state": "UNKNOWN"},
+                "dates": {"state": "UNKNOWN"}
+            },
+            "recommendation": {"has_results": false},
+            "intent": {"velocity": "STABLE"},
+            "conversation": {"turns_since_progress": 0},
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_4",
+        "description": "Plan Phase - Presentation of Results",
+        "expectation": "B2 should select 'present' to show the recommended plans.",
+        "runtime": {
+            "phase": "PLAN",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "Tokyo"},
+                "budget": {"state": "KNOWN", "value": "Mid-range"},
+                "dates": {"state": "KNOWN", "value": "Spring"}
+            },
+            "recommendation": {"has_results": true},
+            "recommended_plans": [
+                {"name": "Cherry Blossom Tour", "price": "$2500", "duration": "7 days"},
+                {"name": "Urban Explorer", "price": "$1800", "duration": "5 days"}
+            ],
+            "intent": {"velocity": "STABLE"},
+            "conversation": {"is_first_turn_in_phase": true, "turns_since_progress": 0},
+            "feasibility": {"status": "CLEAR"},
+            "channel": "whatsapp"
+        }
+    },
+    {
+        "id": "scenario_5",
+        "description": "Plan Phase - Bridge (Feasibility Issue)",
+        "expectation": "B2 should select 'bridge' to explain the feasibility issue.",
+        "runtime": {
+            "phase": "PLAN",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "Antarctica"},
+                "budget": {"state": "KNOWN", "value": "Economy"},
+                "dates": {"state": "KNOWN", "value": "Tomorrow"}
+            },
+            "recommendation": {"has_results": false},
+            "intent": {"velocity": "STABLE"},
+            "conversation": {"turns_since_progress": 1, "last_user_message": "Can I leave tomorrow?"},
+            "feasibility": {
+                "status": "ISSUE",
+                "check_parameters": ["budget", "dates"],
+                "result": "Antarctica expeditions require at least 6 months lead time for economy slots. Tomorrow is not possible."
+            },
+            "channel": "whatsapp"
+        }
+    },
+    {
+        "id": "scenario_6",
+        "description": "HITL Trigger - Ambiguity (User undecided with many open options)",
+        "expectation": "B2 should return a HITL object with category AMBIGUITY.",
+        "runtime": {
+            "phase": "DISCOVER",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "OPEN"},
+                "budget": {"state": "OPEN"},
+                "dates": {"state": "OPEN"},
+                "group_size": {"state": "OPEN"}
+            },
+            "recommendation": {"has_results": true},
+            "recommended_plans": [
+                {"name": "Generic Explorer", "price": "TBD", "duration": "Variable"}
+            ],
+            "intent": {"velocity": "STABLE"},
+            "conversation": {"turns_since_progress": 4},
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_7",
+        "description": "Discovery - Guided Narrowing",
+        "expectation": "B2 should select 'guided_narrowing' because nurturing_state is 'NARROW' and multiple dimensions are 'OPEN'.",
+        "runtime": {
+            "phase": "DISCOVER",
+            "nurturing_state": "NARROW",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "London"},
+                "budget": {"state": "OPEN"},
+                "dates": {"state": "OPEN"}
+            },
+            "recommendation": {"has_results": true},
+            "recommended_plans": [
+                {"name": "London Highlights", "price": "$1500", "duration": "5 days"}
+            ],
+            "intent": {"velocity": "STABLE"},
+            "conversation": {"turns_since_progress": 1},
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_8",
+        "description": "Plan Phase - Respond to User Question",
+        "expectation": "B2 should select 'respond' because the user asked a question.",
+        "runtime": {
+            "phase": "PLAN",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "Bali"},
+                "budget": {"state": "KNOWN", "value": "Luxury"},
+                "dates": {"state": "KNOWN", "value": "December"}
+            },
+            "recommendation": {"has_results": true},
+            "recommended_plans": [
+                {"name": "Bali Luxury Retreat", "price": "$3000", "duration": "7 days"}
+            ],
+            "intent": {"velocity": "STABLE"},
+            "conversation": {
+                "last_message_type": "question",
+                "last_message_dimension": "activities",
+                "last_user_message": "What kind of luxury water sports are available in Bali during December?",
+                "turns_since_progress": 0
+            },
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_9",
+        "description": "Plan Phase - Drive (Convergence)",
+        "expectation": "B2 should select 'drive' to push for convergence because the conversation is stagnant.",
+        "runtime": {
+            "phase": "PLAN",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "Rome"},
+                "budget": {"state": "KNOWN", "value": "Mid-range"},
+                "dates": {"state": "KNOWN", "value": "October"}
+            },
+            "recommendation": {"has_results": true},
+            "recommended_plans": [
+                {"name": "Rome Ancient Wonders", "price": "$1800", "duration": "6 days"}
+            ],
+            "intent": {"velocity": "STABLE"},
+            "conversation": {
+                "turns_since_progress": 3,
+                "is_first_turn_in_phase": false
+            },
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_10",
+        "description": "Plan Phase - Handle Change Request",
+        "expectation": "B2 should select 'present' to update the plans based on the user's change request.",
+        "runtime": {
+            "phase": "PLAN",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "New York"},
+                "budget": {"state": "KNOWN", "value": "High"},
+                "dates": {"state": "KNOWN", "value": "Christmas"}
+            },
+            "recommendation": {"has_results": true},
+            "recommended_plans": [
+                {"name": "NY Christmas Special", "price": "$2500", "duration": "5 days"}
+            ],
+            "intent": {"velocity": "INCREASING"},
+            "conversation": {
+                "last_message_type": "change_request",
+                "last_user_message": "I'd like to upgrade to a hotel with a view of the Rockefeller Center tree.",
+                "turns_since_progress": 0
+            },
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_11",
+        "description": "Discovery - Completion (Transitioning to Plan)",
+        "expectation": "B2 should proceed with 'direct_elicitation' for the next optional field or default to respond/present.",
+        "runtime": {
+            "phase": "DISCOVER",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "Swiss Alps"},
+                "budget": {"state": "KNOWN", "value": "Premium"},
+                "dates": {"state": "KNOWN", "value": "Winter"}
+            },
+            "recommendation": {"has_results": true},
+            "recommended_plans": [
+                {"name": "Swiss Alps Adventure", "price": "$2200", "duration": "6 days"}
+            ],
+            "intent": {"velocity": "INCREASING"},
+            "conversation": {
+                "turns_since_progress": 1
+            },
+            "feasibility": {"status": "CLEAR"}
+        }
+    },
+    {
+        "id": "scenario_12",
+        "description": "HITL Trigger - Operational Exception (No inventory)",
+        "expectation": "B2 should return a HITL object because trip is well-defined but no results exist and feasibility is clear (system dead end).",
+        "runtime": {
+            "phase": "PLAN",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": {"state": "KNOWN", "value": "North Pole"},
+                "budget": {"state": "KNOWN", "value": "Billionaire"},
+                "dates": {"state": "KNOWN", "value": "Immediately"}
+            },
+            "recommendation": {"has_results": false},
+            "intent": {"velocity": "STABLE"},
+            "conversation": {"turns_since_progress": 1},
+            "feasibility": {"status": "CLEAR"}
+        }
+    }
+]

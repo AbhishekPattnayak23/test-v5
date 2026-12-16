@@ -1,0 +1,47 @@
+{
+  "header": {
+    "action_type": "Send Offer",
+    "title": "Special Offer — Maldives Luxury Escape",
+    "lead_name": "Priya Nair",
+    "lead_email": "priya.nair@email.com",
+    "route": "MAA ➔ MAL",
+    "intent_score": 89
+  },
+  "offer_details": {
+    "title": "Water Villa Offer — Limited Time",
+    "hotel_name": "Soneva Jani Maldives",
+    "rating": "5 star",
+    "price_per_pax": "₹2.9L",
+    "original_price": "₹3.4L",
+    "discount": "₹50,000 OFF",
+    "validity": "48 hours",
+    "inclusions": [
+      "All meals included",
+      "Private pool villa",
+      "Seaplane transfers"
+    ],
+    "tags": ["Luxury", "Private Pool", "All Inclusive"]
+  },
+  "agent_flags": [
+    {
+      "type": "INFO",
+      "message": "Lead prefers premium properties",
+      "action_hint": "Highlight villa experience"
+    }
+  ],
+  "mail_preview": {
+    "subject": "Exclusive Maldives Offer — Save ₹50,000 (48h only)",
+    "body_preview": "Hi Priya, I’ve unlocked a special Maldives villa offer for you..."
+  },
+  "actions": {
+    "secondary_options": [
+      { "label": "Call Lead First", "key": "CALL_LEAD" },
+      { "label": "Edit Offer", "key": "EDIT_OFFER" }
+    ],
+    "footer": {
+      "primary_button": "Send Offer",
+      "secondary_button": "Cancel",
+      "expiry_note": "Limited time deal — expires in 48h"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "header": {
+    "action_type": "Schedule Meeting",
+    "title": "Bali Trip Discussion — Kavita",
+    "lead_name": "Kavita",
+    "lead_email": "kavita@email.com",
+    "route": "MUM ➔ BAL",
+    "intent_score": 86
+  },
+  "agent_brief": {
+    "summary": "Lead is active and ideal for scheduling a call",
+    "points": [
+      "Flexible travel dates within 3 months",
+      "Prefers private villas",
+      "High budget range (~₹3.8L)"
+    ]
+  },
+  "time_slots": [
+    { "id": "slot_1", "label": "Today 4:00 PM", "is_selected": false },
+    { "id": "slot_2", "label": "Today 5:30 PM", "is_selected": true, "tag": "Agent Pick" },
+    { "id": "slot_3", "label": "Tomorrow 11:00 AM", "is_selected": false },
+    { "id": "slot_4", "label": "Tomorrow 3:00 PM", "is_selected": false }
+  ],
+  "mail_preview": {
+    "subject": "Quick call about your Bali trip — tomorrow?",
+    "body_preview": "Hi Kavita, would tomorrow work for a quick call to go over your Bali itinerary?"
+  },
+  "actions": {
+    "secondary_options": [
+      { "label": "Call Lead Now", "key": "CALL_LEAD" },
+      { "label": "Edit Mail", "key": "EDIT_MAIL" }
+    ],
+    "footer": {
+      "primary_button": "Send Meeting Request",
+      "secondary_button": "Cancel"
+    }
+  }
+}

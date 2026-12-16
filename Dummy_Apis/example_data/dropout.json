@@ -1,0 +1,93 @@
+{
+  "total_count": 8,
+  "leads": [
+    {
+      "lead_id": "DO_001",
+      "lead_name": "Rohit Gupta",
+      "route": "DEL ➔ BALI",
+      "label": "New client",
+      "persona": { "type": "Explorer", "category": "Couple" },
+      "metrics": { "package_value": "₹1.4L", "stage": "Proposal sent", "pipeline_days": "10 days" },
+      "ai_insights": { "summary": "No response after proposal", "risk_level": "high", "intent_score": 52 },
+      "last_activity": { "description": "Email unopened", "time_ago": "5d ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "DO_002",
+      "lead_name": "Meena Iyer",
+      "route": "BLR ➔ SIN",
+      "label": "1 past trip",
+      "persona": { "type": "Planner", "category": "Family" },
+      "metrics": { "package_value": "₹1.8L", "stage": "Discussion", "pipeline_days": "9 days" },
+      "ai_insights": { "summary": "Stopped responding mid conversation", "risk_level": "high", "intent_score": 48 },
+      "last_activity": { "description": "WhatsApp inactive", "time_ago": "4d ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "DO_003",
+      "lead_name": "Karthik Reddy",
+      "route": "HYD ➔ DXB",
+      "label": "New client",
+      "persona": { "type": "Quick Planner", "category": "Solo" },
+      "metrics": { "package_value": "₹90K", "stage": "Shortlisted", "pipeline_days": "8 days" },
+      "ai_insights": { "summary": "Lost interest after price discussion", "risk_level": "high", "intent_score": 50 },
+      "last_activity": { "description": "Email ignored", "time_ago": "3d ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "DO_004",
+      "lead_name": "Sneha Kapoor",
+      "route": "DEL ➔ PAR",
+      "label": "2 past trips",
+      "persona": { "type": "Explorer", "category": "Couple" },
+      "metrics": { "package_value": "₹2.2L", "stage": "Proposal sent", "pipeline_days": "11 days" },
+      "ai_insights": { "summary": "Opened mail but no reply", "risk_level": "medium", "intent_score": 55 },
+      "last_activity": { "description": "Email opened", "time_ago": "3d ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "DO_005",
+      "lead_name": "Arjun Mehta",
+      "route": "DEL ➔ GOI",
+      "label": "1 past trip",
+      "persona": { "type": "Weekend Traveler", "category": "Friends" },
+      "metrics": { "package_value": "₹60K", "stage": "Discussion", "pipeline_days": "7 days" },
+      "ai_insights": { "summary": "Shifted to competitor", "risk_level": "high", "intent_score": 45 },
+      "last_activity": { "description": "No activity", "time_ago": "6d ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "DO_006",
+      "lead_name": "Pooja Sharma",
+      "route": "DEL ➔ MAL",
+      "label": "New client",
+      "persona": { "type": "Relaxation Lover", "category": "Couple" },
+      "metrics": { "package_value": "₹2.5L", "stage": "Proposal sent", "pipeline_days": "10 days" },
+      "ai_insights": { "summary": "Budget mismatch concern", "risk_level": "high", "intent_score": 49 },
+      "last_activity": { "description": "Call missed", "time_ago": "5d ago" },
+      "primary_action": "Call Now"
+    },
+    {
+      "lead_id": "DO_007",
+      "lead_name": "Rahul Jain",
+      "route": "BLR ➔ LON",
+      "label": "New client",
+      "persona": { "type": "Planner", "category": "Family" },
+      "metrics": { "package_value": "₹3.1L", "stage": "Discussion", "pipeline_days": "9 days" },
+      "ai_insights": { "summary": "Delayed decision", "risk_level": "medium", "intent_score": 53 },
+      "last_activity": { "description": "Email opened", "time_ago": "4d ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "DO_008",
+      "lead_name": "Nisha Verma",
+      "route": "DEL ➔ BKK",
+      "label": "New client",
+      "persona": { "type": "Explorer", "category": "Friends" },
+      "metrics": { "package_value": "₹1.1L", "stage": "Shortlisted", "pipeline_days": "8 days" },
+      "ai_insights": { "summary": "Stopped engaging after shortlist", "risk_level": "high", "intent_score": 47 },
+      "last_activity": { "description": "Inactive", "time_ago": "5d ago" },
+      "primary_action": "Follow Up"
+    }
+  ]
+}

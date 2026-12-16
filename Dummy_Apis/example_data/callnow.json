@@ -1,0 +1,40 @@
+{
+  "header": {
+    "action_type": "Call Lead",
+    "title": "Priya M — Dropout Risk",
+    "lead_name": "Priya M",
+    "lead_email": "priya.m@email.com",
+    "route": "CHE ➔ NEP",
+    "intent_score": 85
+  },
+  "lead_context": {
+    "phone": "+91 98765 43210",
+    "status": "Silent for 5 days",
+    "location": "Hyderabad, India"
+  },
+  "agent_intelligence": {
+    "insights": [
+      "Lead dropped after pricing discussion",
+      "Viewed itinerary multiple times",
+      "Prefers morning calls"
+    ],
+    "recommendation": "Discuss budget alternatives and re-engage"
+  },
+  "suggested_schedule": {
+    "best_time": "Today, 11:30 AM",
+    "reason": "Based on previous engagement"
+  },
+  "call_script_preview": {
+    "opening_line": "Hi Priya, I noticed you were exploring the Nepal itinerary..."
+  },
+  "actions": {
+    "secondary_options": [
+      { "label": "Add Notes", "key": "ADD_NOTE" }
+    ],
+    "footer": {
+      "primary_button": "Call Now",
+      "secondary_button": "Cancel",
+      "info_note": "Call will be recorded for quality purposes"
+    }
+  }
+}

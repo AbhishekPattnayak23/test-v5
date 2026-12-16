@@ -1,0 +1,93 @@
+{
+  "total_count": 8,
+  "leads": [
+    {
+      "lead_id": "HL_001",
+      "lead_name": "Ram Kim",
+      "route": "HYD ➔ DXB",
+      "label": "3 past trips",
+      "persona": { "type": "Romantic Escapist", "category": "Couple - Honeymoon" },
+      "metrics": { "package_value": "₹1.8L", "stage": "Package matched", "pipeline_days": "4 days" },
+      "ai_insights": { "summary": "Viewed Dubai itinerary multiple times", "risk_level": "low", "intent_score": 92 },
+      "last_activity": { "description": "Email opened", "time_ago": "2h ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "HL_002",
+      "lead_name": "Anita Sharma",
+      "route": "DEL ➔ BKK",
+      "label": "New client",
+      "persona": { "type": "Explorer", "category": "Friends Group" },
+      "metrics": { "package_value": "₹1.2L", "stage": "Shortlisted", "pipeline_days": "2 days" },
+      "ai_insights": { "summary": "Engaging frequently on WhatsApp", "risk_level": "low", "intent_score": 88 },
+      "last_activity": { "description": "WhatsApp reply", "time_ago": "1h ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "HL_003",
+      "lead_name": "Rahul Verma",
+      "route": "BLR ➔ SIN",
+      "label": "VIP – 5 trips",
+      "persona": { "type": "Luxury Seeker", "category": "Family" },
+      "metrics": { "package_value": "₹2.5L", "stage": "Negotiation", "pipeline_days": "6 days" },
+      "ai_insights": { "summary": "Requested premium upgrade", "risk_level": "low", "intent_score": 95 },
+      "last_activity": { "description": "Call scheduled", "time_ago": "30m ago" },
+      "primary_action": "Call Now"
+    },
+    {
+      "lead_id": "HL_004",
+      "lead_name": "Priya Nair",
+      "route": "MAA ➔ MAL",
+      "label": "2 past trips",
+      "persona": { "type": "Relaxation Lover", "category": "Couple" },
+      "metrics": { "package_value": "₹2.2L", "stage": "Package matched", "pipeline_days": "3 days" },
+      "ai_insights": { "summary": "Highly interested in water villas", "risk_level": "low", "intent_score": 90 },
+      "last_activity": { "description": "Viewed itinerary", "time_ago": "45m ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "HL_005",
+      "lead_name": "Karan Mehta",
+      "route": "DEL ➔ DXB",
+      "label": "New client",
+      "persona": { "type": "Quick Planner", "category": "Solo" },
+      "metrics": { "package_value": "₹95K", "stage": "Discussion", "pipeline_days": "1 day" },
+      "ai_insights": { "summary": "Fast decision maker", "risk_level": "low", "intent_score": 87 },
+      "last_activity": { "description": "Email clicked", "time_ago": "20m ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "HL_006",
+      "lead_name": "Sneha Iyer",
+      "route": "BLR ➔ PAR",
+      "label": "VIP – 6 trips",
+      "persona": { "type": "Luxury Explorer", "category": "Couple" },
+      "metrics": { "package_value": "₹3.8L", "stage": "Package matched", "pipeline_days": "5 days" },
+      "ai_insights": { "summary": "Strong engagement with premium stays", "risk_level": "low", "intent_score": 93 },
+      "last_activity": { "description": "Email opened", "time_ago": "1h ago" },
+      "primary_action": "Send Now"
+    },
+    {
+      "lead_id": "HL_007",
+      "lead_name": "Arjun Reddy",
+      "route": "HYD ➔ GOI",
+      "label": "1 past trip",
+      "persona": { "type": "Weekend Traveler", "category": "Friends" },
+      "metrics": { "package_value": "₹45K", "stage": "Shortlisted", "pipeline_days": "2 days" },
+      "ai_insights": { "summary": "Considering multiple Goa packages", "risk_level": "low", "intent_score": 85 },
+      "last_activity": { "description": "Viewed page", "time_ago": "3h ago" },
+      "primary_action": "Follow Up"
+    },
+    {
+      "lead_id": "HL_008",
+      "lead_name": "Neha Kapoor",
+      "route": "DEL ➔ LON",
+      "label": "3 past trips",
+      "persona": { "type": "Planner", "category": "Family" },
+      "metrics": { "package_value": "₹4.5L", "stage": "Negotiation", "pipeline_days": "7 days" },
+      "ai_insights": { "summary": "Finalizing itinerary", "risk_level": "low", "intent_score": 91 },
+      "last_activity": { "description": "Call done", "time_ago": "2h ago" },
+      "primary_action": "Send Now"
+    }
+  ]
+}

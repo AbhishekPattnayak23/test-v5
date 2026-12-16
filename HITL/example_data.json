@@ -1,0 +1,28 @@
+[
+    {
+        "id": "scenario_1",
+        "description": "HITL Trigger - Information Gap (Critical fields unresolved too long)",
+        "expectation": "B2 should return a HITL object with category INFORMATION_GAP.",
+        "input": {
+            "phase": "DISCOVER",
+            "nurturing_state": "NONE",
+            "ti_parameters": {
+                "destination": { "state": "UNKNOWN" },
+                "budget": { "state": "UNKNOWN" },
+                "dates": { "state": "UNKNOWN" }
+            },
+            "recommendation": { "has_results": false },
+            "intent": { "velocity": "STABLE" },
+            "conversation": { "turns_since_progress": 5 },
+            "feasibility": { "status": "CLEAR" }
+        },
+        "output": {
+            "type": "HITL",
+            "data": {
+                "category_code": "INFORMATION_GAP",
+                "reason_string": "Critical trip information remains unresolved after repeated attempts.",
+                "priority_hint": "MEDIUM"
+            }
+        }
+    }
+]

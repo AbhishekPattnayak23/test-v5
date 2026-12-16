@@ -1,0 +1,62 @@
+{
+    "config": {
+        "core_dimensions": [
+            "destination",
+            "budget",
+            "dates"
+        ],
+        "progress_threshold": 4,
+        "priority_order": [
+            "destination",
+            "budget",
+            "dates",
+            "group_size",
+            "reason",
+            "activities",
+            "start_location"
+        ],
+        "channel_map": {
+            "whatsapp": "short conversational",
+            "email": "structured detailed"
+        },
+        "prompt_templates": {
+            "direct_elicitation": {
+                "job": "Ask clearly about {dimension}",
+                "example": "Could you share your budget range?"
+            },
+            "indirect_elicitation": {
+                "job": "Explore preferences around {dimension}",
+                "example": "What kind of destinations excite you?"
+            },
+            "guided_narrowing": {
+                "job": "Help user narrow options for {dimension}",
+                "example": "Would you prefer luxury or adventure?"
+            },
+            "present": {
+                "job": "Present recommendations clearly",
+                "example": "Here are a few options you may like..."
+            },
+            "bridge": {
+                "job": "Handle recommendation or feasibility issue",
+                "example": "We may need to adjust a few preferences..."
+            },
+            "drive": {
+                "job": "Push decision toward convergence",
+                "example": "Which option feels closest to your ideal trip?"
+            },
+            "respond": {
+                "job": "Respond to user query naturally",
+                "example": "Absolutely — here's what I suggest..."
+            }
+        }
+    },
+    "thresholds": {
+        "destination": 2,
+        "budget": 2,
+        "dates": 2,
+        "group_size": 2,
+        "reason": 2,
+        "activities": 2,
+        "start_location": 2
+    }
+}

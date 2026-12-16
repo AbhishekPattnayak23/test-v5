@@ -1,0 +1,52 @@
+{
+  "header": {
+    "action_type": "Send Now - Preview",
+    "title": "Dubai Itinerary — Ram Kim",
+    "lead_name": "Ram Kim",
+    "lead_email": "ram.kim@email.com",
+    "route": "HYD ➔ DXB",
+    "intent_score": 92
+  },
+  "package_options": [
+    {
+      "id": "opt_1",
+      "label": "Primary - ✦ Agent pick",
+      "is_selected": true,
+      "details": {
+        "hotel_name": "Atlantis The Palm — Dubai Marina View",
+        "rating": "5 star",
+        "price_per_pax": "₹1.8L",
+        "dates": "Mar 22 - Mar 27",
+        "duration": "5 nights",
+        "flight_info": "Business class · HYD ➔ DXB · Emirates",
+        "amenities": ["Desert Safari", "Dhow Cruise Dinner", "Burj Khalifa Entry"],
+        "match_score": 87
+      }
+    }
+  ],
+  "agent_flags": {
+    "notes": [
+      "Lead asked about water villa upgrades",
+      "Distance from airport not communicated"
+    ]
+  },
+  "summary_metrics": [
+    { "label": "Matched packages", "value": "3" },
+    { "label": "Est. package value", "value": "₹1.8L" },
+    { "label": "Since last open", "value": "2h" }
+  ],
+  "mail_preview": {
+    "subject": "Your Dubai itinerary is ready — 5 days, 4 nights",
+    "body_preview": "Hi Ram, I've put together a 5-day Dubai itinerary..."
+  },
+  "actions": {
+    "secondary_options": [
+      { "label": "Call Lead First", "key": "CALL_LEAD" },
+      { "label": "Edit Mail", "key": "EDIT_MAIL" }
+    ],
+    "footer": {
+      "primary_button": "Send Now",
+      "secondary_button": "Cancel"
+    }
+  }
+}

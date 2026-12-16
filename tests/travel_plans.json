@@ -1,0 +1,194 @@
+[
+  {
+    "data": {
+      "destination": "India - Tea, Temples and Tibetan Culture in the Eastern Himalayas",
+      "holiday_type": "Heritage & Adventure",
+      "plan_duration": "10 nights",
+      "plan_description": "Eastern Himalayan tour from Kolkata through Gangtok, Pelling, Kalimpong & Darjeeling with culture, tea estates and hillside views.",
+      "price": 3095,
+      "hotel_name": "Various recommended hotels",
+      "star_rating": 4,
+      "nights": 10,
+      "adults": 2,
+      "meal_plan": "Breakfast included",
+      "flights_included": true,
+      "departure_airport": "London Heathrow",
+      "travel_date": "2026-04-15",
+      "media": {
+        "images": [
+          "https://www.expedia.co.in/stories/wp-content/uploads/2022/07/happy_valley.png",
+          "https://thumbs.dreamstime.com/b/beautiful-first-light-sunrise-mount-kanchenjugha-himalaya-sikkim-india-himalayan-mountain-range-orange-tint-mountains-91760708.jpg"
+        ],
+        "plan_information": "https://www.kuoni.co.uk/destinations/asia/india/himalaya/"
+      }
+    }
+  },
+  {
+    "data": {
+      "destination": "India - Kerala Explorer Tour",
+      "holiday_type": "Small Group Tour & Nature",
+      "plan_duration": "9 nights",
+      "plan_description": "Scenic exploration of Kerala including Kochi, Munnar, Thekkady, backwaters and cultural experiences.",
+      "price": 2595,
+      "hotel_name": "Various hotels & houseboat stay",
+      "star_rating": 4,
+      "nights": 9,
+      "adults": 2,
+      "meal_plan": "Breakfast included",
+      "flights_included": true,
+      "departure_airport": "London Heathrow",
+      "travel_date": "2026-03-20",
+      "media": {
+        "images": [
+          "https://image.shutterstock.com/image-photo/this-tea-garden-munnar-hills-260nw-2011517804.jpg",
+          "https://c8.alamy.com/comp/BMX8CF/houseboats-on-the-kerala-backwaters-kerala-india-BMX8CF.jpg"
+        ],
+        "plan_information": "https://www.kuoni.co.uk/destinations/asia/india/kerala/"
+      }
+    }
+  },
+  {
+    "data": {
+      "destination": "India - Exploring India's Intriguing South",
+      "holiday_type": "Suggested Itinerary & Culture",
+      "plan_duration": "10 nights",
+      "plan_description": "South India journey through Hyderabad, Hampi, Coorg, Mysore and Bangalore with culture, history and landscapes.",
+      "price": 3295,
+      "hotel_name": "Various recommended hotels",
+      "star_rating": 4,
+      "nights": 10,
+      "adults": 2,
+      "meal_plan": "Breakfast included",
+      "flights_included": true,
+      "departure_airport": "London Heathrow",
+      "travel_date": "2026-11-01",
+      "media": {
+        "images": [
+          "https://www.karnataka.com/wp-content/uploads/2015/02/vittala-temple-stone-chariot-hampi-wiki.jpg",
+          "https://tse3.mm.bing.net/th/id/OIP.0oY4vNxzUyiC2maTFRdtrQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        "plan_information": "https://www.kuoni.co.uk/destinations/asia/india/states-and-cities-of-south-india/"
+      }
+    }
+  },
+  {
+    "data": {
+      "destination": "India - Exploring India’s Intriguing North",
+      "holiday_type": "Suggested Itinerary & Culture",
+      "plan_duration": "10 nights",
+      "plan_description": "Northern adventure covering Amritsar, Shimla, Jaipur, Agra and Delhi with iconic highlights and local insights.",
+      "price": 2950,
+      "hotel_name": "Various recommended hotels",
+      "star_rating": 4,
+      "nights": 10,
+      "adults": 2,
+      "meal_plan": "Breakfast included",
+      "flights_included": true,
+      "departure_airport": "London Heathrow",
+      "travel_date": "2026-10-01",
+      "media": {
+        "images": [
+          "https://tse2.mm.bing.net/th/id/OIP.YtUxnlAIiqIbJux0i8kuQgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+          "https://tse2.mm.bing.net/th/id/OIP.JRwu95b6i6VIMXXB4aOEKAHaD4?rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        "plan_information": "https://www.kuoni.co.uk/destinations/asia/india/kolkata/"
+      }
+    }
+  },
+  {
+    "data": {
+      "destination": "India - Royal Rajasthan Experience",
+      "holiday_type": "Suggested Itinerary & Culture",
+      "plan_duration": "9 nights",
+      "plan_description": "A royal journey through Jaipur, Jodhpur, Udaipur and Jaisalmer featuring forts, palaces, desert landscapes and vibrant culture.",
+      "price": 2750,
+      "hotel_name": "Various heritage and premium hotels",
+      "star_rating": 4,
+      "nights": 9,
+      "adults": 2,
+      "meal_plan": "Breakfast included",
+      "flights_included": true,
+      "departure_airport": "London Heathrow",
+      "travel_date": "2026-11-10",
+      "media": {
+        "images": [
+          "https://cdn.kuoni.co.uk/media/exports/KuoniUK/ImageGalleryLightboxLarge/474895_ImageGalleryLightboxLarge.jpg",
+          "https://cdn.kuoni.co.uk/media/exports/KuoniUK/ListPhotosLarge/689935_ListPhotosLarge.jpg"
+        ],
+        "plan_information": "https://www.kuoni.co.uk/destinations/asia/india/rajasthan/"
+      }
+    }
+  },
+  {
+    "data": {
+      "destination": "India - Vibrant Mumbai City Escape",
+      "holiday_type": "Suggested Itinerary & Culture",
+      "plan_duration": "6 nights",
+      "plan_description": "Explore the dynamic city of Mumbai with colonial landmarks, Bollywood culture, bustling markets and coastal experiences.",
+      "price": 2150,
+      "hotel_name": "Central city luxury hotels",
+      "star_rating": 4,
+      "nights": 6,
+      "adults": 2,
+      "meal_plan": "Breakfast included",
+      "flights_included": true,
+      "departure_airport": "London Heathrow",
+      "travel_date": "2026-09-15",
+      "media": {
+        "images": [
+          "https://cdn.kuoni.co.uk/media/exports/KuoniUK/ImageGalleryLightboxLarge/392202_ImageGalleryLightboxLarge.jpg",
+          "https://cdn.kuoni.co.uk/media/exports/KuoniUK/ImageGalleryLightboxLarge/392204_ImageGalleryLightboxLarge.jpg"
+        ],
+        "plan_information": "https://www.kuoni.co.uk/destinations/asia/india/mumbai/"
+      }
+    }
+  },
+  {
+    "data": {
+      "destination": "India - Andaman Islands Tropical Retreat",
+      "holiday_type": "Suggested Itinerary & Culture",
+      "plan_duration": "7 nights",
+      "plan_description": "Relax in the Andaman Islands with pristine beaches, coral reefs, snorkelling, island hopping and tranquil nature experiences.",
+      "price": 3250,
+      "hotel_name": "Beachfront resorts",
+      "star_rating": 4,
+      "nights": 7,
+      "adults": 2,
+      "meal_plan": "Breakfast included",
+      "flights_included": true,
+      "departure_airport": "London Heathrow",
+      "travel_date": "2026-12-05",
+      "media": {
+        "images": [
+          "https://media.gettyimages.com/id/600131092/photo/havelock-island-andaman-and-nicobar-india.jpg?s=1024x1024&w=gi&k=20&c=zR6pDHfkecPLnVFSkB3rTJ2ZmQ1nIafFDDRotYjuVlQ=",
+          "https://media.gettyimages.com/id/580038274/photo/aerial-view-of-tropical-beach-andamans.jpg?s=1024x1024&w=gi&k=20&c=jq2lUVwXx6IAyPaQfVhyHBcBxe6lFgR9LcLx3RXjQ0M="
+        ],
+        "plan_information": "https://www.kuoni.co.uk/destinations/asia/india/andaman-islands/"
+      }
+    }
+  },
+  {
+    "data": {
+      "destination": "India - Cultural Kolkata Discovery",
+      "holiday_type": "Suggested Itinerary & Culture",
+      "plan_duration": "5 nights",
+      "plan_description": "Discover Kolkata’s rich heritage with colonial architecture, literary history, vibrant markets and authentic Bengali cuisine.",
+      "price": 2050,
+      "hotel_name": "Premium city hotels",
+      "star_rating": 4,
+      "nights": 5,
+      "adults": 2,
+      "meal_plan": "Breakfast included",
+      "flights_included": true,
+      "departure_airport": "London Heathrow",
+      "travel_date": "2026-10-20",
+      "media": {
+        "images": [
+          "https://cdn.kuoni.co.uk/media/exports/KuoniUK/ImageGalleryLightboxLarge/659768_ImageGalleryLightboxLarge.jpg",
+          "https://cdn.kuoni.co.uk/media/exports/KuoniUK/ImageGalleryLightboxLarge/659769_ImageGalleryLightboxLarge.jpg"
+        ],
+        "plan_information": "https://www.kuoni.co.uk/destinations/asia/india/kolkata/"
+      }
+    }
+  }
+]

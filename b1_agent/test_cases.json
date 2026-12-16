@@ -1,0 +1,503 @@
+[
+  {
+    "user_id": "U001",
+    "mandatory_fields": [
+      "Destination",
+      "Duration",
+      "Budget"
+    ],
+    "guiding_fields": [
+      "Reason for travel",
+      "Activities",
+      "Theme",
+      "Group Size",
+      "Start location",
+      "Start Date",
+      "End Date"
+    ],
+    "thresholds": {
+      "max_matching_products": 5,
+      "book_score": 95,
+      "ask_threshold": 2
+    },
+    "trip_intent": {
+      "Destination": {
+        "state": "UNKNOWN",
+        "value": null,
+        "Num_asks": 1
+      },
+      "Duration": {
+        "state": "UNKNOWN",
+        "value": null,
+        "Num_asks": 1
+      },
+      "Start Date": {
+        "state": "OPEN",
+        "value": "Next month",
+        "Num_asks": 1
+      },
+      "End Date": {
+        "state": "IGNORE",
+        "value": null,
+        "Num_asks": 0
+      },
+      "Group Size": {
+        "state": "KNOWN",
+        "value": 2,
+        "Num_asks": 1
+      },
+      "Budget": {
+        "state": "UNKNOWN",
+        "value": 0,
+        "Num_asks": 2
+      },
+      "Reason for travel": {
+        "state": "OPEN",
+        "value": "Need a break",
+        "Num_asks": 2
+      },
+      "Activities": {
+        "state": "UNKNOWN",
+        "value": [],
+        "Num_asks": 0
+      },
+      "Start location": {
+        "state": "KNOWN",
+        "value": "Delhi",
+        "Num_asks": 1
+      },
+      "Theme": {
+        "state": "OPEN",
+        "value": "Relaxing maybe",
+        "Num_asks": 1
+      },
+      "Recommended Plan": [
+        {
+          "id": "P1",
+          "match_score": 82
+        },
+        {
+          "id": "P2",
+          "match_score": 78
+        }
+      ],
+      "TI History": {
+        "state": "KNOWN",
+        "value": [],
+        "Num_asks": 0
+      }
+    },
+    "expected_output": {
+      "Phase": "DISCOVER",
+      "Nurturing_State": "INSPIRE"
+    }
+  },
+  {
+    "user_id": "U002",
+    "mandatory_fields": [
+      "Destination",
+      "Duration",
+      "Budget"
+    ],
+    "guiding_fields": [
+      "Reason for travel",
+      "Activities",
+      "Theme",
+      "Group Size",
+      "Start location",
+      "Start Date",
+      "End Date"
+    ],
+    "thresholds": {
+      "max_matching_products": 5,
+      "book_score": 95,
+      "ask_threshold": 2
+    },
+    "trip_intent": {
+      "Destination": {
+        "state": "KNOWN",
+        "value": "Goa",
+        "Num_asks": 1
+      },
+      "Duration": {
+        "state": "KNOWN",
+        "value": "4 Days",
+        "Num_asks": 1
+      },
+      "Start Date": {
+        "state": "KNOWN",
+        "value": "2026-06-10",
+        "Num_asks": 1
+      },
+      "End Date": {
+        "state": "KNOWN",
+        "value": "2026-06-14",
+        "Num_asks": 1
+      },
+      "Group Size": {
+        "state": "KNOWN",
+        "value": 4,
+        "Num_asks": 1
+      },
+      "Budget": {
+        "state": "KNOWN",
+        "value": 50000,
+        "Num_asks": 1
+      },
+      "Reason for travel": {
+        "state": "KNOWN",
+        "value": "Friends Trip",
+        "Num_asks": 1
+      },
+      "Activities": {
+        "state": "OPEN",
+        "value": [
+          "Beach",
+          "Nightlife"
+        ],
+        "Num_asks": 1
+      },
+      "Start location": {
+        "state": "KNOWN",
+        "value": "Hyderabad",
+        "Num_asks": 1
+      },
+      "Theme": {
+        "state": "OPEN",
+        "value": "Party",
+        "Num_asks": 1
+      },
+      "Recommended Plan": [
+        {
+          "id": "P10",
+          "match_score": 87
+        },
+        {
+          "id": "P11",
+          "match_score": 85
+        },
+        {
+          "id": "P12",
+          "match_score": 84
+        },
+        {
+          "id": "P13",
+          "match_score": 82
+        },
+        {
+          "id": "P14",
+          "match_score": 81
+        },
+        {
+          "id": "P15",
+          "match_score": 80
+        }
+      ],
+      "TI History": {
+        "state": "KNOWN",
+        "value": [
+          "Pondicherry"
+        ],
+        "Num_asks": 0
+      }
+    },
+    "expected_output": {
+      "Phase": "DISCOVER",
+      "Nurturing_State": "NARROW"
+    }
+  },
+  {
+    "user_id": "U003",
+    "mandatory_fields": [
+      "Destination",
+      "Duration",
+      "Budget"
+    ],
+    "guiding_fields": [
+      "Reason for travel",
+      "Activities",
+      "Theme",
+      "Group Size",
+      "Start location",
+      "Start Date",
+      "End Date"
+    ],
+    "thresholds": {
+      "max_matching_products": 5,
+      "book_score": 95,
+      "ask_threshold": 2
+    },
+    "trip_intent": {
+      "Destination": {
+        "state": "KNOWN",
+        "value": "Japan",
+        "Num_asks": 1
+      },
+      "Duration": {
+        "state": "KNOWN",
+        "value": "10 Days",
+        "Num_asks": 1
+      },
+      "Start Date": {
+        "state": "KNOWN",
+        "value": "2026-03-20",
+        "Num_asks": 1
+      },
+      "End Date": {
+        "state": "KNOWN",
+        "value": "2026-03-30",
+        "Num_asks": 1
+      },
+      "Group Size": {
+        "state": "KNOWN",
+        "value": 2,
+        "Num_asks": 1
+      },
+      "Budget": {
+        "state": "KNOWN",
+        "value": 350000,
+        "Num_asks": 1
+      },
+      "Reason for travel": {
+        "state": "KNOWN",
+        "value": "Cherry Blossom Tour",
+        "Num_asks": 1
+      },
+      "Activities": {
+        "state": "KNOWN",
+        "value": [
+          "Food",
+          "Culture"
+        ],
+        "Num_asks": 1
+      },
+      "Start location": {
+        "state": "KNOWN",
+        "value": "Bangalore",
+        "Num_asks": 1
+      },
+      "Theme": {
+        "state": "KNOWN",
+        "value": "Cultural",
+        "Num_asks": 1
+      },
+      "Recommended Plan": [
+        {
+          "id": "P30",
+          "match_score": 98
+        }
+      ],
+      "TI History": {
+        "state": "KNOWN",
+        "value": [
+          "Thailand"
+        ],
+        "Num_asks": 0
+      }
+    },
+    "expected_output": {
+      "Phase": "PLAN",
+      "Nurturing_State": "NONE"
+    }
+  },
+  {
+    "user_id": "U004",
+    "mandatory_fields": [
+      "Destination",
+      "Duration",
+      "Budget"
+    ],
+    "guiding_fields": [
+      "Reason for travel",
+      "Activities",
+      "Theme",
+      "Group Size",
+      "Start location",
+      "Start Date",
+      "End Date"
+    ],
+    "thresholds": {
+      "max_matching_products": 5,
+      "book_score": 95,
+      "ask_threshold": 2
+    },
+    "trip_intent": {
+      "Destination": {
+        "state": "OPEN",
+        "value": "Europe maybe",
+        "Num_asks": 3
+      },
+      "Duration": {
+        "state": "UNKNOWN",
+        "value": null,
+        "Num_asks": 2
+      },
+      "Start Date": {
+        "state": "OPEN",
+        "value": "Summer",
+        "Num_asks": 2
+      },
+      "End Date": {
+        "state": "UNKNOWN",
+        "value": null,
+        "Num_asks": 1
+      },
+      "Group Size": {
+        "state": "OPEN",
+        "value": "Friends may join",
+        "Num_asks": 2
+      },
+      "Budget": {
+        "state": "OPEN",
+        "value": "Flexible",
+        "Num_asks": 3
+      },
+      "Reason for travel": {
+        "state": "OPEN",
+        "value": "Fun vacation",
+        "Num_asks": 3
+      },
+      "Activities": {
+        "state": "OPEN",
+        "value": [
+          "Adventure"
+        ],
+        "Num_asks": 2
+      },
+      "Start location": {
+        "state": "KNOWN",
+        "value": "Chennai",
+        "Num_asks": 1
+      },
+      "Theme": {
+        "state": "OPEN",
+        "value": "Not sure",
+        "Num_asks": 2
+      },
+      "Recommended Plan": [
+        {
+          "id": "P40",
+          "match_score": 70
+        },
+        {
+          "id": "P41",
+          "match_score": 68
+        },
+        {
+          "id": "P42",
+          "match_score": 65
+        },
+        {
+          "id": "P43",
+          "match_score": 63
+        },
+        {
+          "id": "P44",
+          "match_score": 61
+        },
+        {
+          "id": "P45",
+          "match_score": 60
+        }
+      ],
+      "TI History": {
+        "state": "KNOWN",
+        "value": [],
+        "Num_asks": 0
+      }
+    },
+    "expected_output": {
+      "Phase": "DISCOVER",
+      "Nurturing_State": "INSPIRE"
+    }
+  },
+  {
+    "user_id": "U005",
+    "mandatory_fields": [
+      "Destination",
+      "Duration",
+      "Budget"
+    ],
+    "guiding_fields": [
+      "Reason for travel",
+      "Activities",
+      "Theme",
+      "Group Size",
+      "Start location",
+      "Start Date",
+      "End Date"
+    ],
+    "thresholds": {
+      "max_matching_products": 5,
+      "book_score": 95,
+      "ask_threshold": 2
+    },
+    "trip_intent": {
+      "Destination": {
+        "state": "UNKNOWN",
+        "value": null,
+        "Num_asks": 2
+      },
+      "Duration": {
+        "state": "OPEN",
+        "value": "3 to 5 days",
+        "Num_asks": 2
+      },
+      "Start Date": {
+        "state": "OPEN",
+        "value": "Long weekend",
+        "Num_asks": 2
+      },
+      "End Date": {
+        "state": "IGNORE",
+        "value": null,
+        "Num_asks": 0
+      },
+      "Group Size": {
+        "state": "KNOWN",
+        "value": 1,
+        "Num_asks": 1
+      },
+      "Budget": {
+        "state": "OPEN",
+        "value": "Under 40k",
+        "Num_asks": 2
+      },
+      "Reason for travel": {
+        "state": "OPEN",
+        "value": "Solo escape",
+        "Num_asks": 2
+      },
+      "Activities": {
+        "state": "UNKNOWN",
+        "value": [],
+        "Num_asks": 1
+      },
+      "Start location": {
+        "state": "KNOWN",
+        "value": "Kolkata",
+        "Num_asks": 1
+      },
+      "Theme": {
+        "state": "UNKNOWN",
+        "value": null,
+        "Num_asks": 2
+      },
+      "Recommended Plan": [
+        {
+          "id": "P70",
+          "match_score": 75
+        }
+      ],
+      "TI History": {
+        "state": "KNOWN",
+        "value": [],
+        "Num_asks": 0
+      }
+    },
+    "expected_output": {
+      "Phase": "DISCOVER",
+      "Nurturing_State": "INSPIRE"
+    }
+  }
+]
